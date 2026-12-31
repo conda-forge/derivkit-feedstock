@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.1"
+  version: "1.6.0"
 
 package:
   name: derivkit
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/derivkit/derivkit-${{ version }}.tar.gz
-  sha256: 5f5f61ed0145c554ba4ee7ea6ff26a0a61e4061fe4c45164015ab8257a7dd3b3
+  sha256: bc25d3e29e8e6435077ed13a8fb405a30b8a39cb9a392db34baed282a369e36d
 
 build:
   number: 0
